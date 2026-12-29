@@ -1,0 +1,6 @@
+ts,account,ip,result
+2026-01-05T09:00:00Z,alex,198.51.100.10,failure
+2026-01-05T09:01:00Z,blair,198.51.100.10,failure
+2026-01-05T09:02:00Z,casey,198.51.100.10,failure
+2026-01-05T09:03:00Z,blair,198.51.100.10,success
+2026-01-05T09:04:00Z,alex,203.0.113.20,success

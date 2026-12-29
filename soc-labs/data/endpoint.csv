@@ -1,0 +1,4 @@
+ts,host,user,parent,process,alert
+2026-01-05T10:00:00Z,LAB-WS01,alex,WINWORD.EXE,powershell.exe,suspicious_chain
+2026-01-05T10:02:00Z,LAB-WS02,admin,explorer.exe,powershell.exe,none
+2026-01-05T10:04:00Z,LAB-WS01,alex,powershell.exe,curl.exe,none
